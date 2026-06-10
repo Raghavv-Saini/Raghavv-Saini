@@ -4,7 +4,7 @@
 
 ### Backend Developer • Systems Enthusiast • Cloud Native Learner
 
-Building scalable backend applications, exploring distributed systems, and learning modern cloud-native technologies.
+Building backend applications, exploring distributed systems, and learning modern cloud-native technologies.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/raghavendra-saini)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Raghavv-Saini)
@@ -17,34 +17,40 @@ Building scalable backend applications, exploring distributed systems, and learn
 ## 👨‍💻 About Me
 
 ```yaml
-name        : Raghavendra Saini
-education   : IIIT Gwalior
-program     : Integrated B.Tech + M.Tech (IT)
-focus       :
-  - Backend Development
+name: Raghavendra Saini
+
+education:
+  institute: IIIT Gwalior
+  degree: Integrated B.Tech + M.Tech in Information Technology
+
+focus:
+  - Backend Engineering
   - Distributed Systems
   - Cloud Native Technologies
   - System Design
 
-currently   :
+currently:
+  - Building with Go and Node.js
   - Learning Kubernetes
-  - Learning Docker
+  - Working with Docker
   - Exploring DevOps Practices
-  - Studying Kubernetes Internals
-  - Building Projects in Go
 
-interests   :
-  - Backend Engineering
-  - Distributed Systems
-  - DevOps
-  - Cloud Computing
+interests:
+  - Backend Systems
+  - Cloud Infrastructure
   - Open Source
-
-open_to     :
-  - Collaborations
-  - Open Source Contributions
-  - Interesting Engineering Discussions
+  - Developer Tooling
 ```
+
+---
+
+## 🚀 What I'm Working On
+
+* Building backend services with Go and Node.js
+* Learning Kubernetes and container orchestration
+* Exploring cloud-native development practices
+* Understanding distributed systems and system design
+* Improving software reliability and scalability
 
 ---
 
@@ -76,7 +82,7 @@ open_to     :
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
 
-### DevOps & Tools
+### Infrastructure & Tools
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)
@@ -86,38 +92,27 @@ open_to     :
 
 ---
 
-## 🚀 Featured Projects
+## 🌱 Currently Exploring
 
-### SentinelAPI
-
-Security-focused API testing and monitoring platform with automated vulnerability detection, real-time monitoring, and reporting.
-
-### Stratos Power
-
-Renewable energy estimation platform built with Next.js and Go, featuring forecasting, optimization, and ROI analysis.
-
-### Movie Booking Backend
-
-RESTful backend system with authentication, authorization, booking workflows, and scalable database design.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Raghavv-Saini&show_icons=true&hide_border=true&theme=github_dark"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raghavv-Saini&layout=compact&hide_border=true&theme=github_dark"/>
-
-</div>
+```text
+Kubernetes
+Docker
+Cloud Native Technologies
+Distributed Systems
+System Design
+Linux
+```
 
 ---
 
 ## 📫 Connect
 
-* LinkedIn: linkedin.com/in/raghavendra-saini
+* LinkedIn: https://linkedin.com/in/raghavendra-saini
 * Email: [raghavvv.dev@gmail.com](mailto:raghavvv.dev@gmail.com)
-* GitHub: github.com/Raghavv-Saini
+* GitHub: https://github.com/Raghavv-Saini
 
-> Always learning. Always building.
+---
+
+> "Everybody loves complex systems until they have to debug them at 2 AM."
+
+</div>
